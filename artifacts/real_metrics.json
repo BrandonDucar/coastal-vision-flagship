@@ -1,0 +1,165 @@
+{
+ "dataset": "REAL pipeline thumbnails, eye-curated labels",
+ "real_n_total": 73,
+ "real_n_per_class": {
+  "ai_food_character_scene": 16,
+  "marine_ai_scene": 36,
+  "photographic_food_closeup": 21
+ },
+ "train_real": 51,
+ "test_real": 22,
+ "train_augmentations": 153,
+ "split": "stratified 70/30 seed=7, before augmentation, pHash-deduped, aspect ratio excluded",
+ "softmax_test": {
+  "n": 22,
+  "accuracy": 0.8636,
+  "macro_f1": 0.8188,
+  "per_class": {
+   "ai_food_character_scene": {
+    "precision": 0.75,
+    "recall": 0.6,
+    "f1": 0.6667,
+    "support": 5
+   },
+   "marine_ai_scene": {
+    "precision": 0.9167,
+    "recall": 1.0,
+    "f1": 0.9565,
+    "support": 11
+   },
+   "photographic_food_closeup": {
+    "precision": 0.8333,
+    "recall": 0.8333,
+    "f1": 0.8333,
+    "support": 6
+   }
+  },
+  "confusion_matrix": [
+   [
+    3,
+    1,
+    1
+   ],
+   [
+    0,
+    11,
+    0
+   ],
+   [
+    1,
+    0,
+    5
+   ]
+  ],
+  "labels": [
+   "ai_food_character_scene",
+   "marine_ai_scene",
+   "photographic_food_closeup"
+  ],
+  "expected_calibration_error": 0.0882,
+  "reliability_bins": [
+   {
+    "bin": "0.4-0.6",
+    "n": 1,
+    "mean_confidence": 0.5772,
+    "accuracy": 1.0
+   },
+   {
+    "bin": "0.6-0.8",
+    "n": 3,
+    "mean_confidence": 0.7451,
+    "accuracy": 0.3333
+   },
+   {
+    "bin": "0.8-1.0",
+    "n": 18,
+    "mean_confidence": 0.9601,
+    "accuracy": 0.9444
+   }
+  ],
+  "log_loss": 0.2831,
+  "failure_cases": [
+   {
+    "file": "data/real/ai_food_character_scene/ai_food_character_scene-059.jpg",
+    "true": "ai_food_character_scene",
+    "predicted": "marine_ai_scene",
+    "confidence": 0.8449
+   },
+   {
+    "file": "data/real/ai_food_character_scene/ai_food_character_scene-074.jpg",
+    "true": "ai_food_character_scene",
+    "predicted": "photographic_food_closeup",
+    "confidence": 0.7794
+   },
+   {
+    "file": "data/real/photographic_food_closeup/photographic_food_closeup-056.jpg",
+    "true": "photographic_food_closeup",
+    "predicted": "ai_food_character_scene",
+    "confidence": 0.687
+   }
+  ]
+ },
+ "knn3_test": {
+  "n": 22,
+  "accuracy": 0.7727,
+  "macro_f1": 0.7096,
+  "per_class": {
+   "ai_food_character_scene": {
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.5455,
+    "support": 5
+   },
+   "marine_ai_scene": {
+    "precision": 0.8462,
+    "recall": 1.0,
+    "f1": 0.9167,
+    "support": 11
+   },
+   "photographic_food_closeup": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6667,
+    "support": 6
+   }
+  },
+  "confusion_matrix": [
+   [
+    3,
+    2,
+    0
+   ],
+   [
+    0,
+    11,
+    0
+   ],
+   [
+    3,
+    0,
+    3
+   ]
+  ],
+  "labels": [
+   "ai_food_character_scene",
+   "marine_ai_scene",
+   "photographic_food_closeup"
+  ]
+ },
+ "majority_baseline_accuracy": 0.5,
+ "cv3_accuracy_folds": [
+  0.84,
+  0.7917,
+  0.8333
+ ],
+ "cv3_accuracy_mean": 0.8217,
+ "cv3_accuracy_std": 0.0214,
+ "loss_history": [
+  1.0979,
+  0.054,
+  0.0516,
+  0.0512,
+  0.0512,
+  0.0511
+ ]
+}

@@ -1,0 +1,1000 @@
+{
+ "excluded": {
+  "black_frames": [
+   36,
+   37
+  ],
+  "ambiguous_or_equipment_or_people": [
+   41,
+   61,
+   62,
+   67,
+   75,
+   76
+  ],
+  "phash_near_duplicate_dropped": {
+   "65": "hamming 4 to 44 (same paleta photo)"
+  }
+ },
+ "items": [
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-000.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 0,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-01-scan-0-e26673db-aa22-465b-a9f5-b121d328277d.jpg",
+   "source_sha256": "79bf452075d0b9464781d7649f4b47ac51489dbf05d2f5a6d3e3f636ba2aadf0",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x82c1c61fd6c8e3cb",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-001.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 1,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-02-plan-0-9b84efda-ca51-4af6-bf16-72eb301cadc2.jpg",
+   "source_sha256": "252314b99c0c1f7c9cab180214cafb93932849f6029c714bab1f098ab5d7e272",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd0ecc326b171c9ce",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-002.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 2,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-02-plan-v2-0-47cb0786-6e31-4598-a519-42b6e359d6b3.jpg",
+   "source_sha256": "769b1f7995c0c925b07780a233ce84d938920474005dd0d166909450f5bf9d0c",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x91e4ca7b9530c9e6",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-003.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 3,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-03-ring-0-0d882c96-322b-4074-9b0b-2c16f626cf02.jpg",
+   "source_sha256": "6354d9525106563841d30ba7646c5830f75c6936b739b6e7697f3df21e6f132a",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc4c4c1db3a36c367",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-004.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 4,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-04-wait-0-2fcb282a-c377-460b-b547-3450a23f9d70.jpg",
+   "source_sha256": "f78a727358726028c3f642c4ec863f638d203c190c80aeed29a8d337b83f02e3",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc1e7c0e963d6e11a",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-005.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 5,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-05-gap-0-3a8c5076-fab2-4ee7-affc-1411129e85d6.jpg",
+   "source_sha256": "76df9a2b42517aa303b55a08ee23d329d7ac8819ffd829a232eb4bdc6525b6d7",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc9cec04f49d652a7",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-006.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 6,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-06-catch-v3-0-77827a81-209c-49eb-9597-eb39f07c8d41.jpg",
+   "source_sha256": "c8a82973e2e7d95d0bb9c927995140740cac798d43b961f1005636dbedadf557",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc0e3d467caa552e5",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-007.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 7,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-06-lesson-0-58a59d2b-3fb9-49c5-9330-9ffd7e74eb25.jpg",
+   "source_sha256": "8db38b9536f77441420ebd31c83c54e8ca165a4d1e1bcf163ec228d1ca6ef580",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x91e4ce27c3a8d6ac",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-008.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 8,
+   "source_path_in_pipeline": "coastal-freeze/video-series/dolphin/clips/.thumbnails/media-generation-ep4-06-lesson-v2-0-f1ffad5e-f822-474d-aef8-851db6f8012b.jpg",
+   "source_sha256": "041ad09a3993a2508dc113e3e046785b593aa052cf60d0fadb0bc79fbe0c9804",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x84c38f66d1758b3c",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-009.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 9,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-01-buffet-0-87cb8c09-af23-4fa1-8d36-1bee1f448520.jpg",
+   "source_sha256": "ebab8e913b891b5c85d0e2ebca4afde217c553c5ebea40389bfe9138373ec265",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x95c5ca1b1ca7c4f4",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-010.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 10,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-02-machine-0-e83d90cc-69e7-4d20-b665-089fec4be6ce.jpg",
+   "source_sha256": "75fba3cbe66cc28a4ba5442c3eba5f1e72696cea54d6ed720008f828dfe25631",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x97d4cb991436e1c6",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-011.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 11,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-03-sting-0-41357202-db3c-4f72-83da-2c1fd1942615.jpg",
+   "source_sha256": "ae6e6f3cadceac3a86b79f547f187906062f320e1c80044486ac57dcc2ded6c4",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xa6b6cac901b6236f",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-012.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 12,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-04-noodle-0-39c8e692-a7de-41a0-886c-ab06914c7b0e.jpg",
+   "source_sha256": "97576f1d4118afc16c6c7a997d3c91e45167a85f38e841e6670896c31c346d42",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xa4cbda193ce1c746",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-013.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 13,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-05-mistake-0-0ca13971-a0f5-403c-89f9-137102458346.jpg",
+   "source_sha256": "05b9e57750030c1208c7f20756e6c37db00666d6e2ffc006f7d073fce7b59c1d",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xb7d4c53e21ce818d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-014.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 14,
+   "source_path_in_pipeline": "coastal-freeze/video-series/leatherback/clips/.thumbnails/media-generation-ep5-06-pop-0-71b0146d-ab94-4d24-b39d-5b5b381317d1.jpg",
+   "source_sha256": "d8eef5ef166d2a3758358243f148182001015a22c8ebafe9e011e54423725d03",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xacd0db86cc70c13f",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-015.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 15,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-01-spread-0-32e72921-7824-4813-b2a1-e8237668859d.jpg",
+   "source_sha256": "e68552b498750e07082cbf92eca464ffd7306623981bc89f7e7d9855f0ec8184",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xb8ee03947caf422e",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-016.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 16,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-01b-spread-0-6f8ed986-0800-428e-88b7-a3e311a35f94.jpg",
+   "source_sha256": "b25ea91d266d7e5b6fd2454b11c8241f179132e29f716c9c87f64d726c5804c0",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xa981a5363fc4f80f",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-017.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 17,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-01c-spread-0-157d8ce0-9a83-4af2-afb3-d6bdd85301fa.jpg",
+   "source_sha256": "944e84cddbe91dcd61447f2f91b37141ab2af4ecf8d0524dce25ff989f95fcfb",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x8ba4b9bc604f7358",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-018.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 18,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-02-underwater-0-3c117b2b-374e-4a74-a4ec-740ab9389748.jpg",
+   "source_sha256": "007356566db97c5fbea695820cb2995ffb9aa115fc83e20bf1d1bb69f851dcc6",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x94c7d89a969c9696",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-019.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 19,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-03-hookup-0-61c20ba0-6dbe-47d4-af0f-2ddd1e8c93c6.jpg",
+   "source_sha256": "01ce253261e78e3aaee440fa6d85bf94fa11a806b78c400a2ac2ba5b11daa98b",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd2d03c2855fcac2f",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-020.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 20,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-03b-hookup-0-6ab9717a-a416-48b0-8d62-eae76ffdb0c8.jpg",
+   "source_sha256": "5f7719047e435f26ff81fe03728796d9d342f2cf16212c0fe1c9b9f934141b22",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd5d5222a2da5638f",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-021.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 21,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-04-charge-0-2895bca7-7785-4755-b0e9-6a244fecfdb1.jpg",
+   "source_sha256": "e3d55c560f0826b8dfebf1e75fc2e5c6243614f9d1a2ab056300812c772e3a66",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd99124e79e1df023",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-022.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 22,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-05-leap-0-5df0b2f7-aec9-451a-9ef9-0aa9227c92af.jpg",
+   "source_sha256": "a2a737ff9e4b3b6f25eb0e592565c960106a1021501ee0345e96661a99413832",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc9ea26238dd89d65",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-023.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 23,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-05b-leap-0-8eff98d5-60de-48ce-8c32-3ff425d433ce.jpg",
+   "source_sha256": "f2acf5707d20cf6a0df387cb014c197fb1f48a08553575398deed6ff66cca2ca",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xfeca4743831b31d8",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-024.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 24,
+   "source_path_in_pipeline": "coastal-freeze/video-series/marlin/.thumbnails/media-generation-marlin-06-hat-trophy-0-877af154-3a9f-4cf0-bd08-214d165c60e8.jpg",
+   "source_sha256": "d6c4c7ca71ac6129e748235f2bf250b54a74b4d9c45f2905224a2e3c85b73edd",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xdff3360c3426f160",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-025.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 25,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-01-experiment-0-2f52c76f-d6e0-4899-9f30-0c2d98b0932f.jpg",
+   "source_sha256": "007f415d7d9ab0f777db931a8e13f26b3d259c9a304b0f31232a3f7e49ed9499",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc1ed9ef01e2343e2",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-026.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 26,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-01-experiment-pixarwb-0-eb3bdb9a-d26b-46da-b257-7d795991146f.jpg",
+   "source_sha256": "bfdb4b71860e6c80004a9ca344851f0df837e3aadb5cc0526145684637090d25",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x9c6091a3798e6af6",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-027.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 27,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-02-ham-0-a93fb435-4fb7-4367-993e-9a8c51f23601.jpg",
+   "source_sha256": "105e71254bd06ecb2cea4c27c48be1636a6a3f44ad17dcffa06f2a87eefc2969",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd3e5c0a8cbd645b4",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-028.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 28,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-02-ham-pixarwb-0-e29abe0c-979a-4724-b4b7-a694b049f508.jpg",
+   "source_sha256": "ce0a2a480c1a2c01dedfa4ba468b8e6985e344ccddfeb7b571e04a36a2bfac76",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0x929f81ad82d0bbce",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-029.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 29,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-03-showoff-0-3a7d6d9a-fbd1-4bc0-9037-a7426694c025.jpg",
+   "source_sha256": "01af5b7af1de2c8219b7ecb2126843637b3e9368eb9865357c64a41258d167b8",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xcc0cbfe07932f071",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-030.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 30,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-03-showoff-pixarwb-0-de0c66d8-82a0-4ece-a8bb-317ac05c8b55.jpg",
+   "source_sha256": "1521f49210840584b8a44554a688a4299889dc5f4b725bd9b1dd2d25190cd69f",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xd8d9dab031c78749",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-031.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 31,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-03-showoff-pixarwb-v2-0-80332574-27bc-4229-b1dd-473640e5795c.jpg",
+   "source_sha256": "b0e41a16dae92b61a4cc704b0ad47aa4adea3858998efbe969b6918c8906ad4e",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xde84a7f1c1c63364",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-032.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 32,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-04-pinch-0-9acc34a0-559e-43e3-ac29-8f31ee68b867.jpg",
+   "source_sha256": "ddf1ac3733dfe9817e2355f09ece9844bfe16bff8c209d4985e26f3b3abebb37",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xe97883f099a29d4b",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-033.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 33,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-04-pinch-pixarwb-0-4953b247-3188-47dc-bebe-6eafab79fefd.jpg",
+   "source_sha256": "a51c2d0d430f59f3b1b9e3379dc4d428255eec738bb48b6e77d3e723712c54ab",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xcdda620f1ee11e1c",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-034.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 34,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-04-pinch-pixarwb-v2-0-e1eb4e94-2385-4994-b134-374c5f56b375.jpg",
+   "source_sha256": "b61c49ebc06e157d852b3fc537e5c7c66ccf05876320da16200eb3d7cf19bb9c",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xe0ea5f9563823dc2",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/marine_ai_scene/marine_ai_scene-035.jpg",
+   "label": "marine_ai_scene",
+   "curation_index": 35,
+   "source_path_in_pipeline": "coastal-freeze/video-series/octopus/.thumbnails/media-generation-ep3-05-review-pixarwb-0-0591b8ec-2ceb-4776-baf2-bcfc261a9da8.jpg",
+   "source_sha256": "acf65b14ae1314cbe92cb8db1b08977b0bc82cbe5df1bbcb8aa9267be4afd380",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xf0c1ad9c854b6e5a",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-038.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 38,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-05-starfruit-dance-0-495fc369-116b-41e0-9e1c-1d9d03e7d0ac.jpg",
+   "source_sha256": "153e53966da6c1e1330b7c5e6bed33d4232041a9b3f58fe4af198d0d4993de49",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xdddf68d9d0181784",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-039.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 39,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-06-dragonfruit-chill-0-fd437a8b-ca58-462f-9b98-c402268d90ff.jpg",
+   "source_sha256": "b30332a132e1bc7d446662943390df27ff40cdf057a51dcd7f6b8f48125b8028",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xd49e68d6960ac937",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-040.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 40,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-07-paleta-chaos-0-30d193fa-e2f4-4fc4-91a1-8de90015963b.jpg",
+   "source_sha256": "22b883d5dab933150602540d0b040aa80670d8f6257ce72bdefb25d11c1af6ab",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xc0c13e6f793e1331",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-042.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 42,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-09-vanilla-peach-twirl-0-623fdfa9-4480-4d3f-ba9b-b2cb01613d26.jpg",
+   "source_sha256": "648beb1f9c1e5f748eda16b7b5f9c415beff9136b4e045de371125de27be2c1e",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xc52158e727789c79",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-043.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 43,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-10-lollipop-hop-0-4d3d4ddb-aabf-4265-8525-7194c0b28387.jpg",
+   "source_sha256": "e59a83a33aec0a47ac6c83f58ff337114fa1058ebd83b6926b376975a6016d6e",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xa04aad3e1d18fbb1",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-044.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 44,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-11-paleta-packaged-0-b9e81f6d-fad1-4ea9-9f67-af5765164c13.jpg",
+   "source_sha256": "c0e4e3754f6ef390370076f7e7aef3e9f08e1119575ce9c250d23370cad7dfb0",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xcec33a3c64b9321b",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-045.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 45,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-12-starfruit-wave-0-c59d6185-2975-4a56-89e8-469a8c5573e7.jpg",
+   "source_sha256": "1dfd9272c55117b6c54e203ef39fb4348fe902df41dcd8579f4daffb99be585d",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0x81cb4fd154164bee",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-046.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 46,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-anthro-candy-parade-0-260b1404-98ad-46f7-b8bf-061d7cbb7975.jpg",
+   "source_sha256": "5ea9a08410903608d3b3a023db207495b922ea31f7d93e95529e181e2b5acfeb",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xb74400fae86ede91",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-047.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 47,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-anthro-lollipop-spin-0-6ddd05f4-6e61-4491-a47a-344d72a59893.jpg",
+   "source_sha256": "2032433e860287902819fdacad974d4122f513b9ecc8ddc39d3d01a5a9ba6429",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xfae21553f871a82a",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-048.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 48,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-anthro-mango-cool-0-fd89ccc3-99ca-446a-aa44-76d18f067cf8.jpg",
+   "source_sha256": "10c75d8a7abcc6957e22893dc3869c15cc8f055b115c89041d82d3c73d806f10",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xda3f7f90791a00c3",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-049.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 49,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/.thumbnails/media-generation-anthro-strawberry-wave-0-ace91cb6-45c7-46ac-ba35-e70c4e5532e6.jpg",
+   "source_sha256": "771592bb6cf9060bbff18dd7a841eddd7c88c4beca10cd5dd614457d6830e97b",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xa112fd35d06f8e94",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-050.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 50,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-anthro-mango-snap-0-1fec3b2f-262b-417a-9cde-053775dfceec.jpg",
+   "source_sha256": "2ef3f42ba0e748be70c7360f2d16c6cc2ee0713ae65ba93a4deeb9ff168811ea",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xdc5ce1768472a6d8",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-051.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 51,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-anthro-orange-taste-0-0c4eac4a-f616-4f44-961a-cd5874c82ca6.jpg",
+   "source_sha256": "b7fbaf15d521a826f512cdb33b912a70061f1da49a6d806ba207d835d151edec",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xc3614f078f344eec",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-052.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 52,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-anthro-strawberry-offer-0-7a031773-3766-4637-a958-6e9bed26b6ec.jpg",
+   "source_sha256": "8ac45ebac5e31afd822ed8e12c76c81d66f30377a0db6e4273f39341e7523de2",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xa04c37f1bda22bd8",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-053.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 53,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-chili-character-bark-0-dc3696d6-7f0b-4579-8ac0-face3f39db64.jpg",
+   "source_sha256": "458330be821ece7f08672a1c1e008ec0548f404ea706b550d662340972c5c561",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xd5d190fb29642cc7",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-054.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 54,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-mango-character-tray-0-5184dd2b-1967-4fe0-99c4-8402390095cb.jpg",
+   "source_sha256": "e69e00e968ed7bca307c13fe5386cb6ac3c806e8f5abe1fc5043c25fbcb66ec1",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xdb5e70e8217c6934",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-055.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 55,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-orange-character-slices-0-2a005f21-993f-4a23-b281-337d04e798e2.jpg",
+   "source_sha256": "59a87e38746fc24a0614cb1405be4012dd3a53dbe272a18d9fa5a1d24819184d",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xeb7825d593833839",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-056.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 56,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/anthro/new/.thumbnails/media-generation-skateboarder-strawberry-shatte-0-768b0c01-c5ee-4661-a901-8e1ec493ee9f.jpg",
+   "source_sha256": "9ee9954e06addb6d92558b0b05e0a01e573b370816659a413265e0362d4cfa86",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0x95ec6931369e4bc2",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-057.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 57,
+   "source_path_in_pipeline": "coastal-freeze/real-batch-2026-10-26/.thumbnails/media-generation-tiny-world-banana-mango-0-f1ac3a38-1b0c-41ec-96f9-6ba4c261ebc4.jpg",
+   "source_sha256": "dfa95f330068d87dec6619cfa4374694b7b24568537c25ea4e32fb99c756f1f1",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0x8aab37eeb2106c99",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-058.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 58,
+   "source_path_in_pipeline": "coastal-freeze/real-batch-2026-10-26/.thumbnails/media-generation-tiny-world-banana-mango-v2-ste-0-600bc039-74e3-4173-8758-1767e7a4f6e9.jpg",
+   "source_sha256": "0bc541cf63285c05ae1a4d95d750ebdef2a7b605f9aa7f2ab809cee963f4c310",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xa4cc18b373a3da4d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-059.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 59,
+   "source_path_in_pipeline": "coastal-freeze/real-batch-2026-10-26/.thumbnails/media-generation-tiny-world-raspberry-v2-steady-0-02ec112f-a0cb-480a-ac09-9d95cf8b6611.jpg",
+   "source_sha256": "b857be3900660b09d9bb90a8e0a0ab7032e12827e0e59b93645853f45aa88f74",
+   "original_size": [
+    1280,
+    720
+   ],
+   "phash": "0xf2d7a1540f072b1d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-060.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 60,
+   "source_path_in_pipeline": "coastal-freeze/real-batch-2026-10-26/.thumbnails/media-generation-tiny-world-raspberry-wash-0-83cf4bde-4e57-40fd-a581-4e3e275cc661.jpg",
+   "source_sha256": "0b1509cf9308d235e87a8035ab400949d00f36df5faec061468228dbb87c3288",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0x8e0e97f52c793921",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-063.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 63,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/.thumbnails/media-generation-banana-crescent-0-ce8a8717-1124-4f87-aedd-c0050ac05fe3.jpg",
+   "source_sha256": "e823fa0e183a0561ee5b4bf0cf702531a033354a369b8b7cc508e8eb712c74c5",
+   "original_size": [
+    704,
+    1248
+   ],
+   "phash": "0x95944acb2be53d26",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-064.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 64,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/.thumbnails/media-generation-candy-boulder-climb-0-ff556031-6781-40be-9727-d5efd2635e9b.jpg",
+   "source_sha256": "8cd6f94895dfba4900e8af18c352ead02a49c69912fa7fefeef088dec4b0bd2d",
+   "original_size": [
+    832,
+    1104
+   ],
+   "phash": "0xfd2eb96963d82422",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-066.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 66,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/.thumbnails/media-generation-kiwi-cliff-climb-0-ad26cc9f-19cc-474e-8d71-1ae6c03132ea.jpg",
+   "source_sha256": "29c91c908d8ca1ce7dcff6a446d26959455992ff9f8861502881040551379376",
+   "original_size": [
+    704,
+    1248
+   ],
+   "phash": "0xc0c13f9f2c1e33d8",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-068.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 68,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/.thumbnails/media-generation-pineapple-fortress-0-dbcf4bff-03c1-4025-b065-8323c04fb9fc.jpg",
+   "source_sha256": "a6843ccbdd4af89fb4d0536e6fa00f3c0f73af39a7cadd21d615c8a69d9c4fe2",
+   "original_size": [
+    704,
+    1248
+   ],
+   "phash": "0xc0dc78e18f787863",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-069.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 69,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/.thumbnails/media-generation-starfruit-mesa-0-87c7410e-c400-4dae-a076-cca22f58e6f0.jpg",
+   "source_sha256": "32e5d86fe6de8ae17864e56141dab68cae40c57388d63cf61181e6ff3af67ca3",
+   "original_size": [
+    704,
+    1248
+   ],
+   "phash": "0x92b92da5ad720b2d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-070.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 70,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/asmr-lab/.thumbnails/media-generation-asmr-berry-crumble-0-3ae9be16-b854-4fca-a3f2-95f8dd5aee71.jpg",
+   "source_sha256": "aa11c8a0bb367ec60095d15ccc036d2ce3987c2f7cf178ff222700555a7b5642",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xc7982c6b3332969d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-071.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 71,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/asmr-lab/.thumbnails/media-generation-asmr-candy-crack-0-9e45e09e-4e23-40f9-809d-3145db0c375f.jpg",
+   "source_sha256": "6ae2336021b3a67400d060454a3bb719695ebb45765a434f4aef9928a87882b3",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xb2ec5cf448937471",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/photographic_food_closeup/photographic_food_closeup-072.jpg",
+   "label": "photographic_food_closeup",
+   "curation_index": 72,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/asmr-lab/.thumbnails/media-generation-asmr-honeycomb-snap-0-0a87f3fa-29c3-476d-b5bc-9cadceee67fe.jpg",
+   "source_sha256": "e7d24afccf4e2c98bdbb5796e63a6065dce0fbf05f7042b6ca5c8ca00ded8c17",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xa3fd7d5315362222",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-073.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 73,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/mountain-climbers/.thumbnails/media-generation-10-raspberry-ridge-0-23c95206-ee10-44dd-8d29-cce91dcd8331.jpg",
+   "source_sha256": "2fdc7b02aba8f217249ba19bdfd4ed0721e921314941aa5e179d18d7d8721fec",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xdc998f58377cd120",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-074.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 74,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/mountain-climbers/.thumbnails/media-generation-11-sandwich-summit-0-bfffb354-7c56-45b7-ad6b-f53db8d5cdbf.jpg",
+   "source_sha256": "4dec89a880ed8d57d4de69247339340215ed7487ca335eb7af3c384083aa5790",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xc9a5349a5a9b6b07",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-077.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 77,
+   "source_path_in_pipeline": "coastal-freeze/social-videos/will-it-freeze-dry/.thumbnails/media-generation-will-it-freeze-dry-02-marshmal-0-b73637cb-bfa3-4ef3-a902-7f10ef5edb7a.jpg",
+   "source_sha256": "205d1b5f1c1deb4285153d41cf4b35b37694f19159a4fb382477acd8475d80c0",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0x9dab62c58ef1609c",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-078.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 78,
+   "source_path_in_pipeline": "coastal-freeze/tiny-world-2026/.thumbnails/media-generation-tiny-icecream-glacier-rappel-0-78d1baae-2c1c-44c9-a8f8-1eecec3a9b5a.jpg",
+   "source_sha256": "f5cfa6f9e12584fba42d1b46f821e6e9e3ff622373d43b7094beab097422b6c7",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xd0f6cd74663ac145",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-079.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 79,
+   "source_path_in_pipeline": "coastal-freeze/tiny-world-2026/.thumbnails/media-generation-tiny-mango-mountain-climb-0-a46d03d6-3850-43e1-90ed-5f11d965223b.jpg",
+   "source_sha256": "f082903348666ec5967cbd42f86f5618f90f10e3974775c5b410644851d19dac",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0x84a963f972366c39",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-080.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 80,
+   "source_path_in_pipeline": "coastal-freeze/tiny-world-2026/.thumbnails/media-generation-tiny-pineapple-fortress-0-47ebf389-9aa5-4df6-906f-2fe97679651d.jpg",
+   "source_sha256": "33faf4bc5674e5063e016247f941e3a9db4605f575e5b7d1bc0f68697637bdcd",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0x93896086fc36dc9d",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/real/ai_food_character_scene/ai_food_character_scene-081.jpg",
+   "label": "ai_food_character_scene",
+   "curation_index": 81,
+   "source_path_in_pipeline": "coastal-freeze/tiny-world-2026/.thumbnails/media-generation-tiny-strawberry-sea-sail-0-6f8afcf8-16d6-4bc1-ab92-b9de82079e88.jpg",
+   "source_sha256": "c59d2ce31713d7d17a57e2a5ee32aa9a4933bd86f1ec0c39f250c274b56d1009",
+   "original_size": [
+    720,
+    1280
+   ],
+   "phash": "0xf1512da726ca9b4a",
+   "label_method": "manual eye-curation of contact sheet, 2026-12-18"
+  },
+  {
+   "file": "data/qa_samples/real_beach_camera_frame.jpg",
+   "label": "QA_ONLY",
+   "note": "camera frame, beach Dec 1 2026; 6 correlated frames exist, 1 bundled",
+   "source_sha256": "f5e52be341f6300f7271ab3d823fc7c9372476f5fa248de3cd5e68ecd8a94e0a"
+  },
+  {
+   "file": "data/qa_samples/flat_text_card.jpg",
+   "label": "QA_ONLY",
+   "note": "framecheck incident sample, single video",
+   "source_sha256": "2b9a4751dae7ff5c7667d1fef0565b4ef5991fa9b5eb113bf1498563e37a7751"
+  },
+  {
+   "file": "data/qa_samples/flat_text_card_t13.jpg",
+   "label": "QA_ONLY",
+   "note": "same video t=13, for motion check",
+   "source_sha256": "3abd12374433d27a2e38110621d3e7396522b2962c2507c9f09af38f59560881"
+  },
+  {
+   "file": "data/qa_samples/rendered_scene.jpg",
+   "label": "QA_ONLY",
+   "note": "framecheck scene sample",
+   "source_sha256": "89131fa11a8b5028d43471add51329bc7e5b264d6d5fa0ff7f7dd97f646eb1e8"
+  },
+  {
+   "file": "data/qa_samples/rendered_scene_t13.jpg",
+   "label": "QA_ONLY",
+   "note": "same scene t=13",
+   "source_sha256": "0215abd39d0f2eea273602107820dbd16cb222842ddec470958ad03edb4e5628"
+  }
+ ]
+}

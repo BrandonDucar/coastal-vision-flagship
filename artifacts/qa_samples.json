@@ -1,0 +1,114 @@
+[
+ {
+  "file": "flat_text_card.jpg",
+  "model_version": "coastal-vision-1.0.0",
+  "content_sha256": "85be550349bd6925caacf82d43636c6d06a8a8d50358c11e588ba1587d3f2553",
+  "phash": "0x91eeee33146b9c88",
+  "verdict": "flagged",
+  "flags": [
+   "static_or_near_static"
+  ],
+  "features": {
+   "laplacian_variance": 0.012428649701178074,
+   "dominant_color_share": 0.4426727294921875,
+   "distinct_quantized_colors": 68,
+   "flat_pixel_fraction": 0.8746490478515625,
+   "edge_density": 0.0819854736328125,
+   "mean_luma": 0.778724193572998,
+   "luma_std": 0.1742805689573288,
+   "clipped_dark": 0.0,
+   "clipped_bright": 0.1167755126953125,
+   "p05": 0.6104823350906372,
+   "p95": 0.9977647662162781
+  },
+  "motion_vs_compare": {
+   "changed_pixel_fraction": 0.002655029296875,
+   "mean_abs_diff": 0.0012317926157265902,
+   "p99_abs_diff": 0.012278378009796143
+  },
+  "near_duplicates": [],
+  "thresholds": {
+   "blur_laplacian_var_below": 0.0005,
+   "flat_fraction_above": 0.95,
+   "dominant_above": 0.55,
+   "clipped_above": 0.35,
+   "dark_mean_below": 0.05,
+   "static_changed_below": 0.01,
+   "duplicate_hamming_at_most": 6
+  },
+  "note": "no-automated-flags is not a pass; frames still need a look.",
+  "receipt_sha256": "87d39a766dcdd64ec43bd486708bdd82872f87abd2e9e4b6709c1e385c25ff21"
+ },
+ {
+  "file": "rendered_scene.jpg",
+  "model_version": "coastal-vision-1.0.0",
+  "content_sha256": "a42f0aa9ba11ca439c3da4538d19bca74872a29c6f33fe616a602dc7886b6c39",
+  "phash": "0xb3becc1c196623cc",
+  "verdict": "no-automated-flags",
+  "flags": [],
+  "features": {
+   "laplacian_variance": 0.011391631327569485,
+   "dominant_color_share": 0.537322998046875,
+   "distinct_quantized_colors": 95,
+   "flat_pixel_fraction": 0.9043731689453125,
+   "edge_density": 0.0611572265625,
+   "mean_luma": 0.7173743844032288,
+   "luma_std": 0.18829624354839325,
+   "clipped_dark": 0.0,
+   "clipped_bright": 0.0130767822265625,
+   "p05": 0.3643764853477478,
+   "p95": 0.9650941491127014
+  },
+  "motion_vs_compare": {
+   "changed_pixel_fraction": 0.01397705078125,
+   "mean_abs_diff": 0.0030631045810878277,
+   "p99_abs_diff": 0.13989019393920898
+  },
+  "near_duplicates": [],
+  "thresholds": {
+   "blur_laplacian_var_below": 0.0005,
+   "flat_fraction_above": 0.95,
+   "dominant_above": 0.55,
+   "clipped_above": 0.35,
+   "dark_mean_below": 0.05,
+   "static_changed_below": 0.01,
+   "duplicate_hamming_at_most": 6
+  },
+  "note": "no-automated-flags is not a pass; frames still need a look.",
+  "receipt_sha256": "1ea094a74df53ecf2ef1db5d8d40b5c977aecf95ea8e092f517c30368992ece1"
+ },
+ {
+  "file": "real_beach_camera_frame.jpg",
+  "model_version": "coastal-vision-1.0.0",
+  "content_sha256": "43644d2186d7637046f891a51d5b906bff28502ce31be29948d1ae554095bc04",
+  "phash": "0xe49aef4649a6817c",
+  "verdict": "no-automated-flags",
+  "flags": [],
+  "features": {
+   "laplacian_variance": 0.008106173947453499,
+   "dominant_color_share": 0.3233642578125,
+   "distinct_quantized_colors": 31,
+   "flat_pixel_fraction": 0.689422607421875,
+   "edge_density": 0.0165252685546875,
+   "mean_luma": 0.7168013453483582,
+   "luma_std": 0.12434304505586624,
+   "clipped_dark": 0.0,
+   "clipped_bright": 0.0,
+   "p05": 0.5220823884010315,
+   "p95": 0.8665137887001038
+  },
+  "motion_vs_compare": null,
+  "near_duplicates": [],
+  "thresholds": {
+   "blur_laplacian_var_below": 0.0005,
+   "flat_fraction_above": 0.95,
+   "dominant_above": 0.55,
+   "clipped_above": 0.35,
+   "dark_mean_below": 0.05,
+   "static_changed_below": 0.01,
+   "duplicate_hamming_at_most": 6
+  },
+  "note": "no-automated-flags is not a pass; frames still need a look.",
+  "receipt_sha256": "4da0a4186251e0d62e885d17f9f12f1c6f1d1c1622a924336e4912723eaa6fe5"
+ }
+]
