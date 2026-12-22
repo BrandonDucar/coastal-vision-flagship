@@ -80,3 +80,9 @@ MIT © 2026 Brandon Ducar. See `MODEL_CARD.md` and `data/manifest.json`.
 Issues and pull requests are welcome. Please run the test suite
 (`python -m unittest discover -s tests`) before opening a pull request, and
 keep changes dependency-light — the project runs on numpy + Pillow only.
+
+## Citation
+
+If you reference this work, please cite the repository: Brandon Ducar,
+*Coastal Vision* (2026), https://github.com/BrandonDucar/coastal-vision-flagship
+— metrics and data provenance live in `MODEL_CARD.md` and `data/manifest.json`.
