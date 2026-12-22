@@ -31,3 +31,11 @@ Verdict wording is `no-automated-flags`, never "passed".
 (`src/coastal_vision/qa.py`); blur Laplacian-variance < 0.0005 at 256px,
 flat fraction > 0.95, clipping > 0.35, static < 1% changed pixels,
 duplicate pHash Hamming <= 6.
+
+## Reproducing the reported metrics
+
+```bash
+pip install .
+coastal-vision evaluate   # writes artifacts/metrics.json
+python -m unittest discover -s tests
+```
