@@ -74,3 +74,9 @@ python -m unittest discover -s tests    # 16 tests, no pytest needed
 73 real images from one business's pipeline; single curator, no inter-annotator agreement; series variants (e.g. dolphin episodes) share palettes, so CV is optimistic versus truly unseen series; closed-set, no OOD rejection yet (the beach-frame failure above); 64px classical features will lose to a CNN on anything general — the point is a dependency-light, inspectable router+gate that runs anywhere for $0. Next steps: OOD threshold on max-probability/energy, series-grouped CV, and growing the food classes, which are where the errors live.
 
 MIT © 2026 Brandon Ducar. See `MODEL_CARD.md` and `data/manifest.json`.
+
+## Citation
+
+If you reference this work, please cite the repository: Brandon Ducar,
+*Coastal Vision* (2026), https://github.com/BrandonDucar/coastal-vision-flagship
+— metrics and data provenance live in `MODEL_CARD.md` and `data/manifest.json`.
